@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#001010"/>
+      <stop offset="100%" style="stop-color:#002020"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a6a6a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#2a6a6a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <rect width="1920" height="1080" fill="url(#glow)"/>
+  
+  <path d="M192.0 108.0 L1728.0 108.0 L960.0 972.0 Z" fill="#2a6a6a" opacity="0.04"/>
+  <path d="M384.0 972.0 L1536.0 972.0 L960.0 108.0 Z" fill="#2a6a6a" opacity="0.03"/>
+      <text x="960" y="495.9" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#e0f0f0" text-anchor="middle" opacity="0.95">As misericórdias do Senhor são a causa de não sermos consumidos, porque as suas</text>
+    <text x="960" y="564.5" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#e0f0f0" text-anchor="middle" opacity="0.95">misericórdias não têm fim; renovam-se cada manhã; grande é a tua fidelidade.</text>
+
+  <text x="960" y="681.1" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#2a6a6a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Lamentações 3:22-23</text>
+</svg>

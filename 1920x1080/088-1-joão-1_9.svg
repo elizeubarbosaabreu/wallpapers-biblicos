@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#141008"/>
+      <stop offset="100%" style="stop-color:#221a0e"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7a6a3a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#7a6a3a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <rect width="1920" height="1080" fill="url(#glow)"/>
+  
+  <path d="M960.0 108.0 L1056.0 270.0 L1344.0 270.0 L1113.6 356.40000000000003 L1190.4 518.4 L960.0 432.0 L729.6 518.4 L806.4 356.40000000000003 L576.0 270.0 L864.0 270.0 Z" fill="#7a6a3a" opacity="0.05" transform="translate(0, 324.0)"/>
+  <path d="M960.0 108.0 L1056.0 270.0 L1344.0 270.0 L1113.6 356.40000000000003 L1190.4 518.4 L960.0 432.0 L729.6 518.4 L806.4 356.40000000000003 L576.0 270.0 L864.0 270.0 Z" fill="#7a6a3a" opacity="0.03" transform="translate(0, 540.0) scale(0.7) translate(288.0, 0)"/>
+      <text x="960" y="495.9" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#f0ece0" text-anchor="middle" opacity="0.95">Se confessarmos os nossos pecados, ele é fiel e justo para nos perdoar os</text>
+    <text x="960" y="564.5" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#f0ece0" text-anchor="middle" opacity="0.95">pecados e nos purificar de toda injustiça.</text>
+
+  <text x="960" y="681.1" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#7a6a3a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">I João 1:9</text>
+</svg>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 3840 2160">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0808"/>
+      <stop offset="100%" style="stop-color:#2a1010"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8a2a2a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#8a2a2a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="3840" height="2160" fill="url(#bg)"/>
+  <rect width="3840" height="2160" fill="url(#glow)"/>
+  
+  <rect x="1344.0" y="756.0" width="1152.0" height="648.0" fill="none" stroke="#8a2a2a" stroke-width="1" opacity="0.06" transform="rotate(45, 1920.0, 1080.0)"/>
+  <rect x="1536.0" y="864.0" width="768.0" height="432.0" fill="none" stroke="#8a2a2a" stroke-width="1" opacity="0.04" transform="rotate(45, 1920.0, 1080.0)"/>
+      <text x="1920" y="1060.4" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="98" fill="#f0e4e4" text-anchor="middle" opacity="0.95">Mas eu esperarei continuamente e te louvarei mais e mais.</text>
+
+  <text x="1920" y="1295.6" font-family="Arial, Helvetica, sans-serif" font-size="49" fill="#8a2a2a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Salmos 71:14</text>
+</svg>

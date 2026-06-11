@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1440" viewBox="0 0 2560 1440">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0018"/>
+      <stop offset="100%" style="stop-color:#1a0a30"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5a3a8a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#5a3a8a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="2560" height="1440" fill="url(#bg)"/>
+  <rect width="2560" height="1440" fill="url(#glow)"/>
+  
+  <circle cx="384.0" cy="216.0" r="28.8" fill="#5a3a8a" opacity="0.15"/>
+  <circle cx="2176.0" cy="216.0" r="28.8" fill="#5a3a8a" opacity="0.15"/>
+  <circle cx="384.0" cy="1224.0" r="28.8" fill="#5a3a8a" opacity="0.15"/>
+  <circle cx="2176.0" cy="1224.0" r="28.8" fill="#5a3a8a" opacity="0.15"/>
+  <circle cx="1280.0" cy="115.2" r="21.599999999999998" fill="#5a3a8a" opacity="0.1"/>
+  <circle cx="1280.0" cy="1324.8" r="21.599999999999998" fill="#5a3a8a" opacity="0.1"/>
+  <circle cx="204.8" cy="720.0" r="21.599999999999998" fill="#5a3a8a" opacity="0.1"/>
+  <circle cx="2355.2000000000003" cy="720.0" r="21.599999999999998" fill="#5a3a8a" opacity="0.1"/>
+      <text x="1280" y="707.0" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="65" fill="#ece8f8" text-anchor="middle" opacity="0.95">Cria em mim, ó Deus, um coração puro e renova em mim um espírito estável.</text>
+
+  <text x="1280" y="862.0" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5a3a8a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Salmos 51:10</text>
+</svg>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="2340" viewBox="0 0 1080 2340">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a1a0e"/>
+      <stop offset="100%" style="stop-color:#0e2a1a"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3a7a4a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#3a7a4a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="2340" fill="url(#bg)"/>
+  <rect width="1080" height="2340" fill="url(#glow)"/>
+  
+  <circle cx="540.0" cy="1170.0" r="432.0" fill="none" stroke="#3a7a4a" stroke-width="2" opacity="0.06"/>
+  <circle cx="540.0" cy="1170.0" r="378.0" fill="none" stroke="#3a7a4a" stroke-width="1" opacity="0.04"/>
+  <circle cx="540.0" cy="1170.0" r="324.0" fill="none" stroke="#3a7a4a" stroke-width="1" opacity="0.03"/>
+      <text x="540" y="1125.9" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#e8f0ea" text-anchor="middle" opacity="0.95">Cantai ao Senhor um cântico novo; cantai ao</text>
+    <text x="540" y="1194.5" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#e8f0ea" text-anchor="middle" opacity="0.95">Senhor, toda a terra.</text>
+
+  <text x="540" y="1311.1" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#3a7a4a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Salmos 96:1</text>
+</svg>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="2340" viewBox="0 0 1080 2340">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a1628"/>
+      <stop offset="100%" style="stop-color:#1a1a3e"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a6fa5;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#4a6fa5;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="2340" fill="url(#bg)"/>
+  <rect width="1080" height="2340" fill="url(#glow)"/>
+  
+  <circle cx="864.0" cy="468.0" r="324.0" fill="#4a6fa5" opacity="0.08"/>
+  <circle cx="216.0" cy="1872.0" r="270.0" fill="#4a6fa5" opacity="0.06"/>
+  <line x1="0" y1="0" x2="1080" y2="2340" stroke="#4a6fa5" stroke-width="1" opacity="0.04"/>
+  <line x1="1080" y1="0" x2="0" y2="2340" stroke="#4a6fa5" stroke-width="1" opacity="0.04"/>
+      <text x="540" y="1125.9" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#e8e8f0" text-anchor="middle" opacity="0.95">Em paz também me deitarei e dormirei, porque</text>
+    <text x="540" y="1194.5" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#e8e8f0" text-anchor="middle" opacity="0.95">só tu, Senhor, me fazes habitar em segurança.</text>
+
+  <text x="540" y="1311.1" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#4a6fa5" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Salmos 4:8</text>
+</svg>

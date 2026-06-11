@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 3840 2160">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a1628"/>
+      <stop offset="100%" style="stop-color:#1a1a3e"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a6fa5;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#4a6fa5;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="3840" height="2160" fill="url(#bg)"/>
+  <rect width="3840" height="2160" fill="url(#glow)"/>
+  
+  <circle cx="3072.0" cy="432.0" r="648.0" fill="#4a6fa5" opacity="0.08"/>
+  <circle cx="768.0" cy="1728.0" r="540.0" fill="#4a6fa5" opacity="0.06"/>
+  <line x1="0" y1="0" x2="3840" y2="2160" stroke="#4a6fa5" stroke-width="1" opacity="0.04"/>
+  <line x1="3840" y1="0" x2="0" y2="2160" stroke="#4a6fa5" stroke-width="1" opacity="0.04"/>
+      <text x="1920" y="991.8" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="98" fill="#e8e8f0" text-anchor="middle" opacity="0.95">O Senhor é a minha luz e a minha salvação; a quem temerei? O Senhor é a força</text>
+    <text x="1920" y="1129.0" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="98" fill="#e8e8f0" text-anchor="middle" opacity="0.95">da minha vida; de quem me recearei?</text>
+
+  <text x="1920" y="1364.2" font-family="Arial, Helvetica, sans-serif" font-size="49" fill="#4a6fa5" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Salmos 27:1</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#001010"/>
+      <stop offset="100%" style="stop-color:#002020"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a6a6a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#2a6a6a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  <rect width="1080" height="1920" fill="url(#glow)"/>
+  
+  <path d="M108.0 192.0 L972.0 192.0 L540.0 1728.0 Z" fill="#2a6a6a" opacity="0.04"/>
+  <path d="M216.0 1728.0 L864.0 1728.0 L540.0 192.0 Z" fill="#2a6a6a" opacity="0.03"/>
+      <text x="540" y="915.9" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#e0f0f0" text-anchor="middle" opacity="0.95">E tudo quanto fizerdes, fazei-o de todo o</text>
+    <text x="540" y="984.5" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#e0f0f0" text-anchor="middle" opacity="0.95">coração, como ao Senhor e não aos homens.</text>
+
+  <text x="540" y="1101.1" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#2a6a6a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Colossenses 3:23</text>
+</svg>

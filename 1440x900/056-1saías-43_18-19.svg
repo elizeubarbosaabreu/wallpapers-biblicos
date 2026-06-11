@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#001010"/>
+      <stop offset="100%" style="stop-color:#002020"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a6a6a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#2a6a6a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#bg)"/>
+  <rect width="1440" height="900" fill="url(#glow)"/>
+  
+  <path d="M144.0 90.0 L1296.0 90.0 L720.0 810.0 Z" fill="#2a6a6a" opacity="0.04"/>
+  <path d="M288.0 810.0 L1152.0 810.0 L720.0 90.0 Z" fill="#2a6a6a" opacity="0.03"/>
+      <text x="720" y="414.0" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="40" fill="#e0f0f0" text-anchor="middle" opacity="0.95">Não vos lembreis das coisas passadas, nem considereis as antigas. Eis</text>
+    <text x="720" y="470.0" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="40" fill="#e0f0f0" text-anchor="middle" opacity="0.95">que faço uma coisa nova; agora sairá à luz; porventura não a percebeis?</text>
+
+  <text x="720" y="566.0" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#2a6a6a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Isaías 43:18-19</text>
+</svg>

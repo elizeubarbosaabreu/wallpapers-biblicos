@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="2340" viewBox="0 0 1080 2340">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#001010"/>
+      <stop offset="100%" style="stop-color:#002020"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a6a6a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#2a6a6a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="2340" fill="url(#bg)"/>
+  <rect width="1080" height="2340" fill="url(#glow)"/>
+  
+  <path d="M108.0 234.0 L972.0 234.0 L540.0 2106.0 Z" fill="#2a6a6a" opacity="0.04"/>
+  <path d="M216.0 2106.0 L864.0 2106.0 L540.0 234.0 Z" fill="#2a6a6a" opacity="0.03"/>
+      <text x="540" y="1023.0" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#e0f0f0" text-anchor="middle" opacity="0.95">Já estou crucificado com Cristo; e vivo, não</text>
+    <text x="540" y="1091.6" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#e0f0f0" text-anchor="middle" opacity="0.95">mais eu, mas Cristo vive em mim; e a vida que</text>
+    <text x="540" y="1160.2" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#e0f0f0" text-anchor="middle" opacity="0.95">agora vivo na carne vivo-a na fé do Filho de</text>
+    <text x="540" y="1228.8" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#e0f0f0" text-anchor="middle" opacity="0.95">Deus, o qual me amou e se entregou a si mesmo</text>
+    <text x="540" y="1297.4" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#e0f0f0" text-anchor="middle" opacity="0.95">por mim.</text>
+
+  <text x="540" y="1414.0" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#2a6a6a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Gálatas 2:20</text>
+</svg>

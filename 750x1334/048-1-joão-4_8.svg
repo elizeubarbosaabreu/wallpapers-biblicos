@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="1334" viewBox="0 0 750 1334">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#141008"/>
+      <stop offset="100%" style="stop-color:#221a0e"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7a6a3a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#7a6a3a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="750" height="1334" fill="url(#bg)"/>
+  <rect width="750" height="1334" fill="url(#glow)"/>
+  
+  <path d="M375.0 133.4 L412.50000000000006 333.5 L525.0 333.5 L434.99999999999994 440.22 L465.0 640.3199999999999 L375.0 533.6 L285.0 640.3199999999999 L315.0 440.22 L225.0 333.5 L337.5 333.5 Z" fill="#7a6a3a" opacity="0.05" transform="translate(0, 400.2)"/>
+  <path d="M375.0 133.4 L412.50000000000006 333.5 L525.0 333.5 L434.99999999999994 440.22 L465.0 640.3199999999999 L375.0 533.6 L285.0 640.3199999999999 L315.0 440.22 L225.0 333.5 L337.5 333.5 Z" fill="#7a6a3a" opacity="0.03" transform="translate(0, 667.0) scale(0.7) translate(112.5, 0)"/>
+      <text x="375" y="636.4" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="34" fill="#f0ece0" text-anchor="middle" opacity="0.95">Aquele que não ama não conhece a Deus,</text>
+    <text x="375" y="684.0" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="34" fill="#f0ece0" text-anchor="middle" opacity="0.95">porque Deus é amor.</text>
+
+  <text x="375" y="765.6" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#7a6a3a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">I João 4:8</text>
+</svg>

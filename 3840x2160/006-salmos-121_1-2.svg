@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 3840 2160">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#001010"/>
+      <stop offset="100%" style="stop-color:#002020"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a6a6a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#2a6a6a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="3840" height="2160" fill="url(#bg)"/>
+  <rect width="3840" height="2160" fill="url(#glow)"/>
+  
+  <path d="M384.0 216.0 L3456.0 216.0 L1920.0 1944.0 Z" fill="#2a6a6a" opacity="0.04"/>
+  <path d="M768.0 1944.0 L3072.0 1944.0 L1920.0 216.0 Z" fill="#2a6a6a" opacity="0.03"/>
+      <text x="1920" y="991.8" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="98" fill="#e0f0f0" text-anchor="middle" opacity="0.95">Elevo os meus olhos para os montes; de onde me vem o socorro? O meu socorro</text>
+    <text x="1920" y="1129.0" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="98" fill="#e0f0f0" text-anchor="middle" opacity="0.95">vem do Senhor, que fez o céu e a terra.</text>
+
+  <text x="1920" y="1364.2" font-family="Arial, Helvetica, sans-serif" font-size="49" fill="#2a6a6a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Salmos 121:1-2</text>
+</svg>

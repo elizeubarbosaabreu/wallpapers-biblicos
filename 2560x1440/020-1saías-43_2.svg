@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1440" viewBox="0 0 2560 1440">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#000e18"/>
+      <stop offset="100%" style="stop-color:#001e30"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a5a7a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#2a5a7a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="2560" height="1440" fill="url(#bg)"/>
+  <rect width="2560" height="1440" fill="url(#glow)"/>
+  
+  <path d="M1280.0 216.0 L1280.0 1224.0" stroke="#2a5a7a" stroke-width="2" opacity="0.06"/>
+  <path d="M768.0 503.99999999999994 L1792.0 503.99999999999994" stroke="#2a5a7a" stroke-width="2" opacity="0.06"/>
+  <circle cx="1280.0" cy="806.4000000000001" r="43.199999999999996" fill="none" stroke="#2a5a7a" stroke-width="1" opacity="0.05"/>
+      <text x="1280" y="616.0" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="65" fill="#e0ecf4" text-anchor="middle" opacity="0.95">Quando passares pelas águas, estarei contigo; quando pelos rios, eles não te</text>
+    <text x="1280" y="707.0" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="65" fill="#e0ecf4" text-anchor="middle" opacity="0.95">submergirão; quando passares pelo fogo, não te queimarás, nem a chama arderá em</text>
+    <text x="1280" y="798.0" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="65" fill="#e0ecf4" text-anchor="middle" opacity="0.95">ti.</text>
+
+  <text x="1280" y="953.0" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2a5a7a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Isaías 43:2</text>
+</svg>

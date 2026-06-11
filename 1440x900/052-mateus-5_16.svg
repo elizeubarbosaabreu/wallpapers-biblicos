@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0a2e"/>
+      <stop offset="100%" style="stop-color:#2a1548"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7b4fa5;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#7b4fa5;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#bg)"/>
+  <rect width="1440" height="900" fill="url(#glow)"/>
+  
+  <rect x="144.0" y="90.0" width="1152.0" height="720.0" fill="none" stroke="#7b4fa5" stroke-width="1" opacity="0.06" rx="27.0"/>
+  <rect x="216.0" y="135.0" width="1007.9999999999999" height="630.0" fill="none" stroke="#7b4fa5" stroke-width="1" opacity="0.04" rx="18.0"/>
+      <text x="720" y="414.0" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="40" fill="#f0e8f8" text-anchor="middle" opacity="0.95">Assim resplandeça a vossa luz diante dos homens, para que vejam as</text>
+    <text x="720" y="470.0" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="40" fill="#f0e8f8" text-anchor="middle" opacity="0.95">vossas boas obras e glorifiquem o vosso Pai, que está nos céus.</text>
+
+  <text x="720" y="566.0" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#7b4fa5" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Mateus 5:16</text>
+</svg>

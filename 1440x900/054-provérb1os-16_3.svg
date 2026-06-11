@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0a0a"/>
+      <stop offset="100%" style="stop-color:#2a1510"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8a3a2a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#8a3a2a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#bg)"/>
+  <rect width="1440" height="900" fill="url(#glow)"/>
+  
+  <rect x="-90.0" y="-90.0" width="450.0" height="450.0" fill="#8a3a2a" opacity="0.04" transform="rotate(45)"/>
+  <rect x="1260.0" y="720.0" width="450.0" height="450.0" fill="#8a3a2a" opacity="0.04" transform="rotate(45)"/>
+      <text x="720" y="442.0" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="40" fill="#f0e8e8" text-anchor="middle" opacity="0.95">Confia ao Senhor as tuas obras, e teus pensamentos serão estabelecidos.</text>
+
+  <text x="720" y="538.0" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#8a3a2a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Provérbios 16:3</text>
+</svg>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="1334" viewBox="0 0 750 1334">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a1628"/>
+      <stop offset="100%" style="stop-color:#1a1a3e"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a6fa5;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#4a6fa5;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="750" height="1334" fill="url(#bg)"/>
+  <rect width="750" height="1334" fill="url(#glow)"/>
+  
+  <circle cx="600.0" cy="266.8" r="225.0" fill="#4a6fa5" opacity="0.08"/>
+  <circle cx="150.0" cy="1067.2" r="187.5" fill="#4a6fa5" opacity="0.06"/>
+  <line x1="0" y1="0" x2="750" y2="1334" stroke="#4a6fa5" stroke-width="1" opacity="0.04"/>
+  <line x1="750" y1="0" x2="0" y2="1334" stroke="#4a6fa5" stroke-width="1" opacity="0.04"/>
+      <text x="375" y="612.6" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="34" fill="#e8e8f0" text-anchor="middle" opacity="0.95">Confiai nele, ó povo, em todos os tempos;</text>
+    <text x="375" y="660.2" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="34" fill="#e8e8f0" text-anchor="middle" opacity="0.95">derramai perante ele o vosso coração; Deus é</text>
+    <text x="375" y="707.8" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="34" fill="#e8e8f0" text-anchor="middle" opacity="0.95">o nosso refúgio.</text>
+
+  <text x="375" y="789.4" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#4a6fa5" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Salmos 62:8</text>
+</svg>

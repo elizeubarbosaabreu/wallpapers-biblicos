@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1366" height="768" viewBox="0 0 1366 768">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#141008"/>
+      <stop offset="100%" style="stop-color:#221a0e"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7a6a3a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#7a6a3a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1366" height="768" fill="url(#bg)"/>
+  <rect width="1366" height="768" fill="url(#glow)"/>
+  
+  <path d="M683.0 76.80000000000001 L751.3000000000001 192.0 L956.1999999999999 192.0 L792.28 253.44 L846.92 368.64 L683.0 307.20000000000005 L519.08 368.64 L573.72 253.44 L409.8 192.0 L614.7 192.0 Z" fill="#7a6a3a" opacity="0.05" transform="translate(0, 230.39999999999998)"/>
+  <path d="M683.0 76.80000000000001 L751.3000000000001 192.0 L956.1999999999999 192.0 L792.28 253.44 L846.92 368.64 L683.0 307.20000000000005 L519.08 368.64 L573.72 253.44 L409.8 192.0 L614.7 192.0 Z" fill="#7a6a3a" opacity="0.03" transform="translate(0, 384.0) scale(0.7) translate(204.9, 0)"/>
+      <text x="683" y="377.2" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="34" fill="#f0ece0" text-anchor="middle" opacity="0.95">Não desprezeis o dia das coisas pequenas.</text>
+
+  <text x="683" y="458.8" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#7a6a3a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Zacarias 4:10</text>
+</svg>

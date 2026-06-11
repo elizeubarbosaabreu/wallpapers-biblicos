@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1125" height="2436" viewBox="0 0 1125 2436">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0a0a"/>
+      <stop offset="100%" style="stop-color:#2a1510"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8a3a2a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#8a3a2a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1125" height="2436" fill="url(#bg)"/>
+  <rect width="1125" height="2436" fill="url(#glow)"/>
+  
+  <rect x="-112.5" y="-112.5" width="562.5" height="562.5" fill="#8a3a2a" opacity="0.04" transform="rotate(45)"/>
+  <rect x="900.0" y="2211.0" width="562.5" height="562.5" fill="#8a3a2a" opacity="0.04" transform="rotate(45)"/>
+      <text x="562" y="1172.1" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="51" fill="#f0e8e8" text-anchor="middle" opacity="0.95">Torre forte é o nome do Senhor; para ela</text>
+    <text x="562" y="1243.5" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="51" fill="#f0e8e8" text-anchor="middle" opacity="0.95">correrá o justo e estará em alto refúgio.</text>
+
+  <text x="562" y="1364.9" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#8a3a2a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Provérbios 18:10</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1366" height="768" viewBox="0 0 1366 768">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0808"/>
+      <stop offset="100%" style="stop-color:#2a1010"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8a2a2a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#8a2a2a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1366" height="768" fill="url(#bg)"/>
+  <rect width="1366" height="768" fill="url(#glow)"/>
+  
+  <rect x="478.09999999999997" y="268.79999999999995" width="409.8" height="230.39999999999998" fill="none" stroke="#8a2a2a" stroke-width="1" opacity="0.06" transform="rotate(45, 683.0, 384.0)"/>
+  <rect x="546.4" y="307.20000000000005" width="273.2" height="153.60000000000002" fill="none" stroke="#8a2a2a" stroke-width="1" opacity="0.04" transform="rotate(45, 683.0, 384.0)"/>
+      <text x="683" y="353.4" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="34" fill="#f0e4e4" text-anchor="middle" opacity="0.95">Aquietai-vos e sabei que eu sou Deus; serei exaltado entre as nações; serei</text>
+    <text x="683" y="401.0" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="34" fill="#f0e4e4" text-anchor="middle" opacity="0.95">exaltado sobre a terra.</text>
+
+  <text x="683" y="482.6" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#8a2a2a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Salmos 46:10</text>
+</svg>

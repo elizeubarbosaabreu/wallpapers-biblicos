@@ -1,0 +1,5 @@
+# Ignorar conversões locais
+png/
+*.jpg
+*.jpeg
+*.png

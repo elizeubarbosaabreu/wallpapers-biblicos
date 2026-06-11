@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1366" height="768" viewBox="0 0 1366 768">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#000e18"/>
+      <stop offset="100%" style="stop-color:#001e30"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a5a7a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#2a5a7a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1366" height="768" fill="url(#bg)"/>
+  <rect width="1366" height="768" fill="url(#glow)"/>
+  
+  <path d="M683.0 115.19999999999999 L683.0 652.8" stroke="#2a5a7a" stroke-width="2" opacity="0.06"/>
+  <path d="M409.8 268.79999999999995 L956.1999999999999 268.79999999999995" stroke="#2a5a7a" stroke-width="2" opacity="0.06"/>
+  <circle cx="683.0" cy="430.08000000000004" r="23.04" fill="none" stroke="#2a5a7a" stroke-width="1" opacity="0.05"/>
+      <text x="683" y="377.2" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="34" fill="#e0ecf4" text-anchor="middle" opacity="0.95">E conhecereis a verdade, e a verdade vos libertará.</text>
+
+  <text x="683" y="458.8" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#2a5a7a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">João 8:32</text>
+</svg>

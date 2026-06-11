@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1366" height="768" viewBox="0 0 1366 768">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0a0a"/>
+      <stop offset="100%" style="stop-color:#2a1510"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8a3a2a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#8a3a2a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1366" height="768" fill="url(#bg)"/>
+  <rect width="1366" height="768" fill="url(#glow)"/>
+  
+  <rect x="-76.80000000000001" y="-76.80000000000001" width="384.0" height="384.0" fill="#8a3a2a" opacity="0.04" transform="rotate(45)"/>
+  <rect x="1212.4" y="614.4" width="384.0" height="384.0" fill="#8a3a2a" opacity="0.04" transform="rotate(45)"/>
+      <text x="683" y="377.2" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="34" fill="#f0e8e8" text-anchor="middle" opacity="0.95">Todas as vossas coisas sejam feitas com amor.</text>
+
+  <text x="683" y="458.8" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#8a3a2a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">I Coríntios 16:14</text>
+</svg>

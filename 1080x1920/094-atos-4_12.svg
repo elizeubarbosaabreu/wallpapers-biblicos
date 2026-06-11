@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0a0a"/>
+      <stop offset="100%" style="stop-color:#2a1510"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8a3a2a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#8a3a2a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  <rect width="1080" height="1920" fill="url(#glow)"/>
+  
+  <rect x="-108.0" y="-108.0" width="540.0" height="540.0" fill="#8a3a2a" opacity="0.04" transform="rotate(45)"/>
+  <rect x="864.0" y="1704.0" width="540.0" height="540.0" fill="#8a3a2a" opacity="0.04" transform="rotate(45)"/>
+      <text x="540" y="881.6" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#f0e8e8" text-anchor="middle" opacity="0.95">E em nenhum outro há salvação, porque debaixo</text>
+    <text x="540" y="950.2" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#f0e8e8" text-anchor="middle" opacity="0.95">do céu nenhum outro nome há, dado entre os</text>
+    <text x="540" y="1018.8" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#f0e8e8" text-anchor="middle" opacity="0.95">homens, pelo qual devamos ser salvos.</text>
+
+  <text x="540" y="1135.4" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#8a3a2a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Atos 4:12</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0808"/>
+      <stop offset="100%" style="stop-color:#2a1010"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8a2a2a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#8a2a2a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <rect width="1920" height="1080" fill="url(#glow)"/>
+  
+  <rect x="672.0" y="378.0" width="576.0" height="324.0" fill="none" stroke="#8a2a2a" stroke-width="1" opacity="0.06" transform="rotate(45, 960.0, 540.0)"/>
+  <rect x="768.0" y="432.0" width="384.0" height="216.0" fill="none" stroke="#8a2a2a" stroke-width="1" opacity="0.04" transform="rotate(45, 960.0, 540.0)"/>
+      <text x="960" y="495.9" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#f0e4e4" text-anchor="middle" opacity="0.95">Tenho posto o Senhor continuamente diante de mim; porquanto está à minha mão</text>
+    <text x="960" y="564.5" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#f0e4e4" text-anchor="middle" opacity="0.95">direita, nunca vacilarei.</text>
+
+  <text x="960" y="681.1" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#8a2a2a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Salmos 16:8</text>
+</svg>

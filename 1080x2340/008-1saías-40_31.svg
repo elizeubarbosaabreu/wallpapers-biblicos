@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="2340" viewBox="0 0 1080 2340">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#141008"/>
+      <stop offset="100%" style="stop-color:#221a0e"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7a6a3a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#7a6a3a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="2340" fill="url(#bg)"/>
+  <rect width="1080" height="2340" fill="url(#glow)"/>
+  
+  <path d="M540.0 234.0 L594.0 585.0 L756.0 585.0 L626.4 772.2 L669.6 1123.2 L540.0 936.0 L410.4 1123.2 L453.59999999999997 772.2 L324.0 585.0 L486.0 585.0 Z" fill="#7a6a3a" opacity="0.05" transform="translate(0, 702.0)"/>
+  <path d="M540.0 234.0 L594.0 585.0 L756.0 585.0 L626.4 772.2 L669.6 1123.2 L540.0 936.0 L410.4 1123.2 L453.59999999999997 772.2 L324.0 585.0 L486.0 585.0 Z" fill="#7a6a3a" opacity="0.03" transform="translate(0, 1170.0) scale(0.7) translate(162.0, 0)"/>
+      <text x="540" y="1091.6" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#f0ece0" text-anchor="middle" opacity="0.95">Mas os que esperam no Senhor renovam as suas</text>
+    <text x="540" y="1160.2" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#f0ece0" text-anchor="middle" opacity="0.95">forças; sobem com asas como águias; correm e</text>
+    <text x="540" y="1228.8" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#f0ece0" text-anchor="middle" opacity="0.95">não se cansam; caminham e não se fatigam.</text>
+
+  <text x="540" y="1345.4" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#7a6a3a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Isaías 40:31</text>
+</svg>

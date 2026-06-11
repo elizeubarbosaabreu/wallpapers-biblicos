@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1050" viewBox="0 0 1680 1050">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a1628"/>
+      <stop offset="100%" style="stop-color:#1a1a3e"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a6fa5;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#4a6fa5;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1680" height="1050" fill="url(#bg)"/>
+  <rect width="1680" height="1050" fill="url(#glow)"/>
+  
+  <circle cx="1344.0" cy="210.0" r="315.0" fill="#4a6fa5" opacity="0.08"/>
+  <circle cx="336.0" cy="840.0" r="262.5" fill="#4a6fa5" opacity="0.06"/>
+  <line x1="0" y1="0" x2="1680" y2="1050" stroke="#4a6fa5" stroke-width="1" opacity="0.04"/>
+  <line x1="1680" y1="0" x2="0" y2="1050" stroke="#4a6fa5" stroke-width="1" opacity="0.04"/>
+      <text x="840" y="482.7" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="47" fill="#e8e8f0" text-anchor="middle" opacity="0.95">Porque a sua ira dura só um momento; no seu favor está a vida; o choro</text>
+    <text x="840" y="548.5" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="47" fill="#e8e8f0" text-anchor="middle" opacity="0.95">pode durar uma noite, mas a alegria vem pela manhã.</text>
+
+  <text x="840" y="660.3" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#4a6fa5" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Salmos 30:5</text>
+</svg>

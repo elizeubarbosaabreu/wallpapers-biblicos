@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="1334" viewBox="0 0 750 1334">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0018"/>
+      <stop offset="100%" style="stop-color:#1a0a30"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5a3a8a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#5a3a8a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="750" height="1334" fill="url(#bg)"/>
+  <rect width="750" height="1334" fill="url(#glow)"/>
+  
+  <circle cx="112.5" cy="200.1" r="15.0" fill="#5a3a8a" opacity="0.15"/>
+  <circle cx="637.5" cy="200.1" r="15.0" fill="#5a3a8a" opacity="0.15"/>
+  <circle cx="112.5" cy="1133.8999999999999" r="15.0" fill="#5a3a8a" opacity="0.15"/>
+  <circle cx="637.5" cy="1133.8999999999999" r="15.0" fill="#5a3a8a" opacity="0.15"/>
+  <circle cx="375.0" cy="106.72" r="11.25" fill="#5a3a8a" opacity="0.1"/>
+  <circle cx="375.0" cy="1227.28" r="11.25" fill="#5a3a8a" opacity="0.1"/>
+  <circle cx="60.0" cy="667.0" r="11.25" fill="#5a3a8a" opacity="0.1"/>
+  <circle cx="690.0" cy="667.0" r="11.25" fill="#5a3a8a" opacity="0.1"/>
+      <text x="375" y="588.8" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="34" fill="#ece8f8" text-anchor="middle" opacity="0.95">Descansa no Senhor e espera nele; não te</text>
+    <text x="375" y="636.4" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="34" fill="#ece8f8" text-anchor="middle" opacity="0.95">indignes por causa daquele que prospera em</text>
+    <text x="375" y="684.0" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="34" fill="#ece8f8" text-anchor="middle" opacity="0.95">seu caminho, por causa do homem que executa</text>
+    <text x="375" y="731.6" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="34" fill="#ece8f8" text-anchor="middle" opacity="0.95">maus intentos.</text>
+
+  <text x="375" y="813.2" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#5a3a8a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Salmos 37:7</text>
+</svg>

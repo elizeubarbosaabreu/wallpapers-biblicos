@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0018"/>
+      <stop offset="100%" style="stop-color:#1a0a30"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5a3a8a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#5a3a8a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#bg)"/>
+  <rect width="1440" height="900" fill="url(#glow)"/>
+  
+  <circle cx="216.0" cy="135.0" r="18.0" fill="#5a3a8a" opacity="0.15"/>
+  <circle cx="1224.0" cy="135.0" r="18.0" fill="#5a3a8a" opacity="0.15"/>
+  <circle cx="216.0" cy="765.0" r="18.0" fill="#5a3a8a" opacity="0.15"/>
+  <circle cx="1224.0" cy="765.0" r="18.0" fill="#5a3a8a" opacity="0.15"/>
+  <circle cx="720.0" cy="72.0" r="13.5" fill="#5a3a8a" opacity="0.1"/>
+  <circle cx="720.0" cy="828.0" r="13.5" fill="#5a3a8a" opacity="0.1"/>
+  <circle cx="115.2" cy="450.0" r="13.5" fill="#5a3a8a" opacity="0.1"/>
+  <circle cx="1324.8" cy="450.0" r="13.5" fill="#5a3a8a" opacity="0.1"/>
+      <text x="720" y="386.0" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="40" fill="#ece8f8" text-anchor="middle" opacity="0.95">Confia no Senhor de todo o teu coração e não te estribes no teu próprio</text>
+    <text x="720" y="442.0" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="40" fill="#ece8f8" text-anchor="middle" opacity="0.95">entendimento. Reconhece-o em todos os teus caminhos, e ele endireitará</text>
+    <text x="720" y="498.0" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="40" fill="#ece8f8" text-anchor="middle" opacity="0.95">as tuas veredas.</text>
+
+  <text x="720" y="594.0" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#5a3a8a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Provérbios 3:5-6</text>
+</svg>

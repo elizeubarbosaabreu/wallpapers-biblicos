@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="1334" viewBox="0 0 750 1334">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a1a"/>
+      <stop offset="100%" style="stop-color:#10102e"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3a5a8a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#3a5a8a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="750" height="1334" fill="url(#bg)"/>
+  <rect width="750" height="1334" fill="url(#glow)"/>
+  
+  <line x1="0" y1="667.0" x2="750" y2="667.0" stroke="#3a5a8a" stroke-width="1" opacity="0.05" stroke-dasharray="15.0 30.0"/>
+  <line x1="375.0" y1="0" x2="375.0" y2="1334" stroke="#3a5a8a" stroke-width="1" opacity="0.05" stroke-dasharray="15.0 30.0"/>
+      <text x="375" y="588.8" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="34" fill="#e8e8f0" text-anchor="middle" opacity="0.95">O temor do Senhor é o princípio da</text>
+    <text x="375" y="636.4" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="34" fill="#e8e8f0" text-anchor="middle" opacity="0.95">sabedoria; bom entendimento têm todos os que</text>
+    <text x="375" y="684.0" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="34" fill="#e8e8f0" text-anchor="middle" opacity="0.95">cumprem os seus mandamentos; o seu louvor</text>
+    <text x="375" y="731.6" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="34" fill="#e8e8f0" text-anchor="middle" opacity="0.95">subsiste para sempre.</text>
+
+  <text x="375" y="813.2" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#3a5a8a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Salmos 111:10</text>
+</svg>

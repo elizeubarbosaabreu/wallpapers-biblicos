@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="2340" viewBox="0 0 1080 2340">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0808"/>
+      <stop offset="100%" style="stop-color:#2a1010"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8a2a2a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#8a2a2a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="2340" fill="url(#bg)"/>
+  <rect width="1080" height="2340" fill="url(#glow)"/>
+  
+  <rect x="378.0" y="819.0" width="324.0" height="702.0" fill="none" stroke="#8a2a2a" stroke-width="1" opacity="0.06" transform="rotate(45, 540.0, 1170.0)"/>
+  <rect x="432.0" y="936.0" width="216.0" height="468.0" fill="none" stroke="#8a2a2a" stroke-width="1" opacity="0.04" transform="rotate(45, 540.0, 1170.0)"/>
+      <text x="540" y="1057.3" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#f0e4e4" text-anchor="middle" opacity="0.95">Sonda-me, ó Deus, e conhece o meu coração;</text>
+    <text x="540" y="1125.9" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#f0e4e4" text-anchor="middle" opacity="0.95">prova-me e conhece os meus pensamentos; vê se</text>
+    <text x="540" y="1194.5" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#f0e4e4" text-anchor="middle" opacity="0.95">há em mim algum caminho mau e guia-me pelo</text>
+    <text x="540" y="1263.1" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#f0e4e4" text-anchor="middle" opacity="0.95">caminho eterno.</text>
+
+  <text x="540" y="1379.7" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#8a2a2a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Salmos 139:23-24</text>
+</svg>

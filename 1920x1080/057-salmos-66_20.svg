@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0018"/>
+      <stop offset="100%" style="stop-color:#1a0a30"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5a3a8a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#5a3a8a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <rect width="1920" height="1080" fill="url(#glow)"/>
+  
+  <circle cx="288.0" cy="162.0" r="21.6" fill="#5a3a8a" opacity="0.15"/>
+  <circle cx="1632.0" cy="162.0" r="21.6" fill="#5a3a8a" opacity="0.15"/>
+  <circle cx="288.0" cy="918.0" r="21.6" fill="#5a3a8a" opacity="0.15"/>
+  <circle cx="1632.0" cy="918.0" r="21.6" fill="#5a3a8a" opacity="0.15"/>
+  <circle cx="960.0" cy="86.4" r="16.2" fill="#5a3a8a" opacity="0.1"/>
+  <circle cx="960.0" cy="993.6" r="16.2" fill="#5a3a8a" opacity="0.1"/>
+  <circle cx="153.6" cy="540.0" r="16.2" fill="#5a3a8a" opacity="0.1"/>
+  <circle cx="1766.4" cy="540.0" r="16.2" fill="#5a3a8a" opacity="0.1"/>
+      <text x="960" y="495.9" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#ece8f8" text-anchor="middle" opacity="0.95">Bendito seja Deus, que não rejeitou a minha oração, nem desviou de mim a sua</text>
+    <text x="960" y="564.5" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#ece8f8" text-anchor="middle" opacity="0.95">benignidade.</text>
+
+  <text x="960" y="681.1" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#5a3a8a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Salmos 66:20</text>
+</svg>

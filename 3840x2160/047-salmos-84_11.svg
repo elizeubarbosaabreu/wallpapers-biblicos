@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 3840 2160">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0018"/>
+      <stop offset="100%" style="stop-color:#1a0a30"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5a3a8a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#5a3a8a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="3840" height="2160" fill="url(#bg)"/>
+  <rect width="3840" height="2160" fill="url(#glow)"/>
+  
+  <circle cx="576.0" cy="324.0" r="43.2" fill="#5a3a8a" opacity="0.15"/>
+  <circle cx="3264.0" cy="324.0" r="43.2" fill="#5a3a8a" opacity="0.15"/>
+  <circle cx="576.0" cy="1836.0" r="43.2" fill="#5a3a8a" opacity="0.15"/>
+  <circle cx="3264.0" cy="1836.0" r="43.2" fill="#5a3a8a" opacity="0.15"/>
+  <circle cx="1920.0" cy="172.8" r="32.4" fill="#5a3a8a" opacity="0.1"/>
+  <circle cx="1920.0" cy="1987.2" r="32.4" fill="#5a3a8a" opacity="0.1"/>
+  <circle cx="307.2" cy="1080.0" r="32.4" fill="#5a3a8a" opacity="0.1"/>
+  <circle cx="3532.8" cy="1080.0" r="32.4" fill="#5a3a8a" opacity="0.1"/>
+      <text x="1920" y="991.8" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="98" fill="#ece8f8" text-anchor="middle" opacity="0.95">Porque o Senhor Deus é um sol e escudo; o Senhor dará graça e glória; não</text>
+    <text x="1920" y="1129.0" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="98" fill="#ece8f8" text-anchor="middle" opacity="0.95">negará nenhum bem aos que andam em retidão.</text>
+
+  <text x="1920" y="1364.2" font-family="Arial, Helvetica, sans-serif" font-size="49" fill="#5a3a8a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Salmos 84:11</text>
+</svg>

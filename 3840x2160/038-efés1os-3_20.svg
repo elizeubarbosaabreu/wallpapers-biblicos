@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 3840 2160">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#141008"/>
+      <stop offset="100%" style="stop-color:#221a0e"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7a6a3a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#7a6a3a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="3840" height="2160" fill="url(#bg)"/>
+  <rect width="3840" height="2160" fill="url(#glow)"/>
+  
+  <path d="M1920.0 216.0 L2112.0 540.0 L2688.0 540.0 L2227.2 712.8000000000001 L2380.8 1036.8 L1920.0 864.0 L1459.2 1036.8 L1612.8 712.8000000000001 L1152.0 540.0 L1728.0 540.0 Z" fill="#7a6a3a" opacity="0.05" transform="translate(0, 648.0)"/>
+  <path d="M1920.0 216.0 L2112.0 540.0 L2688.0 540.0 L2227.2 712.8000000000001 L2380.8 1036.8 L1920.0 864.0 L1459.2 1036.8 L1612.8 712.8000000000001 L1152.0 540.0 L1728.0 540.0 Z" fill="#7a6a3a" opacity="0.03" transform="translate(0, 1080.0) scale(0.7) translate(576.0, 0)"/>
+      <text x="1920" y="991.8" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="98" fill="#f0ece0" text-anchor="middle" opacity="0.95">Ora, àquele que é poderoso para fazer tudo muito mais abundantemente além</text>
+    <text x="1920" y="1129.0" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="98" fill="#f0ece0" text-anchor="middle" opacity="0.95">daquilo que pedimos ou pensamos, segundo o poder que em nós opera.</text>
+
+  <text x="1920" y="1364.2" font-family="Arial, Helvetica, sans-serif" font-size="49" fill="#7a6a3a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Efésios 3:20</text>
+</svg>

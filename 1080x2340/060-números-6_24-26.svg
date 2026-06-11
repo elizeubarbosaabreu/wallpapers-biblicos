@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="2340" viewBox="0 0 1080 2340">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#000e18"/>
+      <stop offset="100%" style="stop-color:#001e30"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a5a7a;stop-opacity:0.03"/>
+      <stop offset="100%" style="stop-color:#2a5a7a;stop-opacity:0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="2340" fill="url(#bg)"/>
+  <rect width="1080" height="2340" fill="url(#glow)"/>
+  
+  <path d="M540.0 351.0 L540.0 1989.0" stroke="#2a5a7a" stroke-width="2" opacity="0.06"/>
+  <path d="M324.0 819.0 L756.0 819.0" stroke="#2a5a7a" stroke-width="2" opacity="0.06"/>
+  <circle cx="540.0" cy="1310.4" r="32.4" fill="none" stroke="#2a5a7a" stroke-width="1" opacity="0.05"/>
+      <text x="540" y="1057.3" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#e0ecf4" text-anchor="middle" opacity="0.95">O Senhor te abençoe e te guarde; o Senhor</text>
+    <text x="540" y="1125.9" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#e0ecf4" text-anchor="middle" opacity="0.95">faça resplandecer o seu rosto sobre ti e</text>
+    <text x="540" y="1194.5" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#e0ecf4" text-anchor="middle" opacity="0.95">tenha misericórdia de ti; o Senhor levante</text>
+    <text x="540" y="1263.1" font-family="Georgia, &#x27;Times New Roman&#x27;, serif" font-size="49" fill="#e0ecf4" text-anchor="middle" opacity="0.95">sobre ti o seu rosto e te dê a paz.</text>
+
+  <text x="540" y="1379.7" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#2a5a7a" text-anchor="middle" opacity="0.8" font-weight="300" letter-spacing="3">Números 6:24-26</text>
+</svg>
